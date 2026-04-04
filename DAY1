@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Physics Course</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 2rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 10px;
+    }
+
+    .dropdown {
+      background: white;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .dropdown-header {
+      padding: 15px;
+      cursor: pointer;
+      font-weight: bold;
+      background: #e0e7ff;
+    }
+
+    .dropdown-content {
+      display: none;
+      padding: 15px;
+      border-top: 1px solid #ccc;
+    }
+
+    .dropdown.active .dropdown-content {
+      display: block;
+    }
+
+    img {
+      max-width: 100%;
+      margin-top: 10px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  AP Physics C: Mech & E/M
+</header>
+
+<div class="container">
+    <div class="dropdown">
+    <div class="dropdown-header">Testing </div>
+    <div class="dropdown-content">
+      <p>
+       Equation format Test ( Desmos, Temml, and iMathEQ ) 
+      </p>
+      <p>
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><msubsup><mo>&#x222b;</mo><mn>0</mn><mi>&#x3c0;</mi></msubsup><msup><mi>sin</mi><mn>2</mn></msup><mo>&#x2061;</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mi>&#x3c0;</mi><mo>&#x22c5;</mo><mi>e</mi><mo>&#x22c5;</mo><msup><mi>x</mi><msqrt class="tml-sml-pad"><mrow><msubsup><mover accent='true'><mi>T</mi><mo>&#x2192;</mo></mover><mn>0</mn><mn class="tml-med-pad">2</mn></msubsup></mrow></msqrt></msup></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mi>d</mi><mi>x</mi></math>
+      </p>
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 0: Lesson 1 - Website Guide</div>
+    <div class="dropdown-content">
+      <p>
+        This website is meant to be a comprehensive study guide for both AP Physics C classes. Each lesson will include tutorials, explanations, diagrams, and derivations; one problem, fully worked out; and another problem, which is meant for you to solve. The answer and explanations for these will also be provided. For each lesson, I will also put links to other creator's lessons on that topic if I find them particularily helpful for that topic. The end of Each Unit will also have many practice FRQ's and MCQ's. Many of these will come from released AP Tests and past progress checks. Also, for these lessons, I will assume this is your first physics class, and you already know calculus, so I can spend more time covering the physics, and not the math. 
+        
+        
+      </p>
+
+      <p>I am going to work on making all guides for Mechanics first before working on E/M, as I am still learning those topics.</p>
+      <p>Here are some calculus courses for if you need to brush up on any concepts</p>
+
+      <a href="https://www.youtube.com/watch?v=LWPzHlSBlxI&list=PLHXZ9OQGMqxfT9RMcReZ4WcoVILP4k6-m">Dr. Bazett's calculus course</a>
+      <p></p>
+      <a href="https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr">Essence of Calculus, by 3blue1brown (very good for understanding the intuition behind calculus)</a>
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 0: Lesson 2 - Vectors and Scalers (Basics)</div>
+    <div class="dropdown-content">
+      <p>
+       In physics, we use two different types of quantities, or numbers
+        
+      </p>
+      <p>
+        The first of the the two is called a Scalar. It only tells you how much of something there is.
+      </p>
+        <p>Some examples of quantifying things using scalars could be:</p>
+        <p>∙4 seconds</p>
+        <p>∙5 pieces of jewelery</p>
+        <p>∙This boxe's volume is 15 meters cubed</p>
+        
+        
+    <p>In contrast, the second type of quantity is called a Vector, and it tells you how much of of something there is and in what direction it is acting. The part of the Vector that tells you how much of something there is is called its magnitude, and the part that gives you the direction is called, fittingly, its direction. For this reason,<b> we can often visualize vectors as arrows in space, where the magnitude corresponds to the length of the arrow, and the direction tells you which way it is pointing.</b></p>
+    <p>Some examples of quantifying things using vectors could be:</p>
+        <p>∙A boxe's velocity is 15 meters per second due North</p>
+        <p>∙This force is 15 Newtons at 30 degrees above the horizontal</p>
+        <p>∙The net Torque on this rod is 30 Newton Meters in the +z direction</p>
+        
+    <p>You dont have o know what any of these terms mean yet, but note how each of these descriptions give both a magnitude and a direction for its vector quantity.</p>
+    <p>Also the notation for a vector is like this, a variable with an arrow on top:
+    <math xmlns="http://www.w3.org/1998/Math/MathML"><mover accent='true'><mi>a</mi><mo>&#x2192;</mo></mover></math></p>
+    <p><b>Practice: classify each as a vector or scalar, the first one is solved (4 questions)</b></p>
+    <p>1: -10 meters per second squared 3 radians above the horizontal (This is a vector: The direction is 3 radians above the horizontal, and the magnitute is 10, the negative sign on it just means that it will now face in the opposite direction than the one specified)</p>
+        <p>2: 30 blocks</p>
+        <p>3: -3 dollars</p>
+            <p>4: .004 kg per m squared, towards Paul</p>
+            
+        <p><b>Answers</b></p>
+        <p>1.Vector(explained above) <br> 2.Scalar(no direction)  <br>3.Scalar(no direction)<br>  4.Vector(.004 is the magnitude and "Towards Paul is the direction"</p>
+
+    <p><b>Additional Resources</b></p>
+
+      <a href="https://www.youtube.com/watch?v=rcDXQ-5H8mk&pp=ygUddmVjdG9ycyBhbmQgc2NhbGFycyBwaHlzaWNzIGM%3D"> Organic Chemistry Tutor: Scalars and Vectors</a>
+
+    </div>
+  </div>
+</div>
+
+<script>
+  // Ensure DOM is loaded before attaching events
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.dropdown-header').forEach(header => {
+      header.addEventListener('click', () => {
+        header.parentElement.classList.toggle('active');
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
