@@ -56,6 +56,9 @@
       margin-top: 10px;
       border-radius: 8px;
     }
+    
+
+
   </style>
 </head>
 
@@ -66,7 +69,7 @@
 </header>
 
 <div class="container">
-    <div class="dropdown">
+  <div class="dropdown">
     <div class="dropdown-header">Testing </div>
     <div class="dropdown-content">
       <p>
@@ -100,8 +103,9 @@
     </div>
   </div>
   <div class="dropdown">
-    <div class="dropdown-header">Unit 0: Lesson 2 - Vectors and Scalers (Basics)</div>
+    <div class="dropdown-header">Unit 1: Lesson 1 - Vectors and Scalers (Basics)</div>
     <div class="dropdown-content">
+        <p><b>Scalars</b></p>
       <p>
        In physics, we use two different types of quantities, or numbers
         
@@ -114,14 +118,14 @@
         <p>∙5 pieces of jewelery</p>
         <p>∙This boxe's volume is 15 meters cubed</p>
         
-        
-    <p>In contrast, the second type of quantity is called a Vector, and it tells you how much of of something there is and in what direction it is acting. The part of the Vector that tells you how much of something there is is called its magnitude, and the part that gives you the direction is called, fittingly, its direction. For this reason,<b> we can often visualize vectors as arrows in space, where the magnitude corresponds to the length of the arrow, and the direction tells you which way it is pointing.</b></p>
+        <p><b>Vectors</b></p>
+    <p>In contrast, the second type of quantity is called a Vector, and it tells you how much of of something there is and in what direction it is acting. The part of the Vector that tells you how much of something there is is called its magnitude, and the part that gives you the direction is called, fittingly, its direction. For this reason,<i> we can often visualize vectors as arrows in space, where the magnitude corresponds to the length of the arrow, and the direction tells you which way it is pointing.</i></p>
     <p>Some examples of quantifying things using vectors could be:</p>
         <p>∙A boxe's velocity is 15 meters per second due North</p>
         <p>∙This force is 15 Newtons at 30 degrees above the horizontal</p>
         <p>∙The net Torque on this rod is 30 Newton Meters in the +z direction</p>
         
-    <p>You dont have o know what any of these terms mean yet, but note how each of these descriptions give both a magnitude and a direction for its vector quantity.</p>
+    <p>You dont have to know what any of these terms mean yet, but note how each of these descriptions give both a magnitude and a direction for its vector quantity.</p>
     <p>Also the notation for a vector is like this, a variable with an arrow on top:
     <math xmlns="http://www.w3.org/1998/Math/MathML"><mover accent='true'><mi>a</mi><mo>&#x2192;</mo></mover></math></p>
     <p><b>Practice: classify each as a vector or scalar, the first one is solved (4 questions)</b></p>
@@ -136,6 +140,688 @@
     <p><b>Additional Resources</b></p>
 
       <a href="https://www.youtube.com/watch?v=rcDXQ-5H8mk&pp=ygUddmVjdG9ycyBhbmQgc2NhbGFycyBwaHlzaWNzIGM%3D"> Organic Chemistry Tutor: Scalars and Vectors</a>
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 2 - Vector Components </div>
+    <div class="dropdown-content">
+      <p>If we visualize a vector a an arrow pointing somewhere in space, with both a magnitude and direction, we can break that vector into two simpler vectors, one along the horizontal and one along the vertical, these are called the vector's x and y components, respectivly.</p>
+      <img src="data:image/png;base64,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" alt="A descriptive text of the image">
+      <p> In the diagram above, if we are trying to break the black vector into its two components, using the definition of sine and cosine, the x component (in blue) would be mcosθ, and the y component of the black vector would be msinθ (in green), where m is the magnitude of the black vector.</p>
+      <p> You may notice that the vector and its two components form a right triangle. This allows us to find the magnitude of a vector if we know the magnitude of its compenents. <i>Many problems will require us to break a vector into its x and y components, solve the problem sepratly for each component, then join 2 new components back together for our answer.</i></p>
+      <p>By using the pythagoreon theorom, the magnitude of a vector based on its components is:</p>
+      <p><math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <msub>
+      <mi>m</mi>
+      <mrow>
+        <mi>t</mi>
+        <mi>o</mi>
+        <mi>t</mi>
+        <mi>a</mi>
+        <mi>l</mi>
+      </mrow>
+    </msub>
+    <mo>=</mo>
+    <msqrt>
+      <mrow>
+        <msubsup>
+          <mi>x</mi>
+          <mrow>
+            <mi>m</mi>
+            <mi>a</mi>
+            <mi>g</mi>
+          </mrow>
+          <mn class="tml-sml-pad">2</mn>
+        </msubsup>
+        <mo>+</mo>
+        <msubsup>
+          <mi>y</mi>
+          <mrow>
+            <mi>m</mi>
+            <mi>a</mi>
+            <mi>g</mi>
+          </mrow>
+          <mn class="tml-sml-pad">2</mn>
+        </msubsup>
+      </mrow>
+    </msqrt>
+  </mrow>
+</math></p>
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 3 - Vector Addition, Subtraction, and Scalar Multiplication</div>
+    <div class="dropdown-content">
+     <p><b>Adding Vectors using components</b></p>
+        <p>There are 3 ways to add Vectors. The first is to break each vector into its components, add them, then convert them back into one vector.</p>
+        <p> Lets try adding a Vector of magnitude 3, facing 30 degrees above the horizontal, with a vector of magnitude 6, facing 60 degrees above the horizontal.</p>
+        Start by breaking the first vector into its x and y components, refer to the formula from the last lesson if you are stuck.
+        <p>
+        Y component: <math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <mn>3</mn>
+    <mrow>
+      <mspace width="0.1667em"></mspace>
+      <mi>sin</mi>
+      <mo>⁡</mo>
+      <mspace width="0.1667em"></mspace>
+    </mrow>
+    <mn>30</mn>
+    <mo>=</mo>
+    <mn>1.5</mn>
+  </mrow>
+</math></p>
+<p></p>
+        X component: <math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <mn>3</mn>
+    <mrow>
+      <mspace width="0.1667em"></mspace>
+      <mi>cos</mi>
+      <mo>⁡</mo>
+      <mspace width="0.1667em"></mspace>
+    </mrow>
+    <mn>30</mn>
+    <mo>=</mo>
+    <mfrac>
+      <mrow>
+        <mn>3</mn>
+        <msqrt>
+          <mn>3</mn>
+        </msqrt>
+      </mrow>
+      <mn>2</mn>
+    </mfrac>
+  </mrow>
+</math>
+<p></p>
+Now we will break the second vector into its components.
+<p>
+    Y component: <math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <mn>6</mn>
+    <mrow>
+      <mspace width="0.1667em"></mspace>
+      <mi>sin</mi>
+      <mo>⁡</mo>
+      <mspace width="0.1667em"></mspace>
+    </mrow>
+    <mn>60</mn>
+    <mo>=</mo>
+    <mn>3</mn>
+    <msqrt>
+      <mn>3</mn>
+    </msqrt>
+  </mrow>
+</math>
+<p></p>
+    X component:<math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <mn>6</mn>
+    <mrow>
+      <mspace width="0.1667em"></mspace>
+      <mi>cos</mi>
+      <mo>⁡</mo>
+      <mspace width="0.1667em"></mspace>
+    </mrow>
+    <mn>60</mn>
+    <mo>=</mo>
+    <mn>3</mn>
+  </mrow>
+</math>
+    <p> Now we can add the x components and the y components separatly to get the components for the sum vector.</p>
+
+<p>X: <math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <mo fence="true" form="prefix" stretchy="true">(</mo>
+    <mfrac>
+      <mrow>
+        <mn>3</mn>
+        <msqrt>
+          <mn>3</mn>
+        </msqrt>
+      </mrow>
+      <mn>2</mn>
+    </mfrac>
+    <mo>+</mo>
+    <mn>3</mn>
+    <mo fence="true" form="postfix" stretchy="true">)</mo>
+  </mrow>
+</math>
+</p>
+<p>Y: <math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <mo fence="true" form="prefix" stretchy="true">(</mo>
+    <mn>3</mn>
+    <msqrt>
+      <mn>3</mn>
+    </msqrt>
+    <mo>+</mo>
+    <mfrac>
+      <mn>3</mn>
+      <mn>2</mn>
+    </mfrac>
+    <mo fence="true" form="postfix" stretchy="true">)</mo>
+  </mrow>
+</math></p>
+<p> Finally, we can use the pythagoreon theorom to find the magnitude of the final vector.</p>
+<p><math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <msqrt>
+      <mrow>
+        <msup>
+          <mrow>
+            <mo fence="true" form="prefix" stretchy="true">(</mo>
+            <mfrac>
+              <mrow>
+                <mn>3</mn>
+                <msqrt>
+                  <mn>3</mn>
+                </msqrt>
+              </mrow>
+              <mn>2</mn>
+            </mfrac>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mo fence="true" form="postfix" stretchy="true">)</mo>
+          </mrow>
+          <mn>2</mn>
+        </msup>
+        <mo>+</mo>
+        <msup>
+          <mrow>
+            <mo fence="true" form="prefix" stretchy="true">(</mo>
+            <mn>3</mn>
+            <msqrt>
+              <mn>3</mn>
+            </msqrt>
+            <mo>+</mo>
+            <mfrac>
+              <mn>3</mn>
+              <mn>2</mn>
+            </mfrac>
+            <mo fence="true" form="postfix" stretchy="true">)</mo>
+          </mrow>
+          <mn>2</mn>
+        </msup>
+      </mrow>
+    </msqrt>
+    <mo>=</mo>
+    <mn>8.73</mn>
+  </mrow>
+</math></p>
+<p>And using trigonometry, we can find the direction of the vector relative to the horizontal</p>
+<p><math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <mrow>
+      <mi>tan</mi>
+      <mo>⁡</mo>
+      <mspace width="0.1667em"></mspace>
+    </mrow>
+    <mi>θ</mi>
+    <mo>=</mo>
+    <mfrac>
+      <mi>O</mi>
+      <mi>A</mi>
+    </mfrac>
+    <mo>=</mo>
+    <mfrac>
+      <mi>y</mi>
+      <mi>x</mi>
+    </mfrac>
+    <mo>=</mo>
+    <mfrac>
+      <mrow>
+        <mo fence="true" form="prefix" stretchy="true">(</mo>
+        <mn>3</mn>
+        <msqrt>
+          <mn>3</mn>
+        </msqrt>
+        <mo>+</mo>
+        <mfrac>
+          <mn>3</mn>
+          <mn>2</mn>
+        </mfrac>
+        <mo fence="true" form="postfix" stretchy="true">)</mo>
+      </mrow>
+      <mrow>
+        <mo fence="true" form="prefix" stretchy="true">(</mo>
+        <mfrac>
+          <mrow>
+            <mn>3</mn>
+            <msqrt>
+              <mn>3</mn>
+            </msqrt>
+          </mrow>
+          <mn>2</mn>
+        </mfrac>
+        <mo>+</mo>
+        <mn>3</mn>
+        <mo fence="true" form="postfix" stretchy="true">)</mo>
+      </mrow>
+    </mfrac>
+  </mrow>
+</math></p>
+<p><math display="block" class="tml-display" style="display:block math;">
+  <mrow>
+    <mi>θ</mi>
+    <mo>=</mo>
+    <msup>
+      <mi>tan</mi>
+      <mrow>
+        <mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo>
+        <mn>1</mn>
+      </mrow>
+    </msup>
+    <mo>⁡</mo>
+    <mrow>
+      <mo fence="true" form="prefix" stretchy="true">(</mo>
+      <mfrac>
+        <mrow>
+          <mo fence="true" form="prefix" stretchy="true">(</mo>
+          <mn>3</mn>
+          <msqrt>
+            <mn>3</mn>
+          </msqrt>
+          <mo>+</mo>
+          <mfrac>
+            <mn>3</mn>
+            <mn>2</mn>
+          </mfrac>
+          <mo fence="true" form="postfix" stretchy="true">)</mo>
+        </mrow>
+        <mrow>
+          <mo fence="true" form="prefix" stretchy="true">(</mo>
+          <mfrac>
+            <mrow>
+              <mn>3</mn>
+              <msqrt>
+                <mn>3</mn>
+              </msqrt>
+            </mrow>
+            <mn>2</mn>
+          </mfrac>
+          <mo>+</mo>
+          <mn>3</mn>
+          <mo fence="true" form="postfix" stretchy="true">)</mo>
+        </mrow>
+      </mfrac>
+      <mo fence="true" form="postfix" stretchy="true">)</mo>
+    </mrow>
+    <mo>=</mo>
+    <mn>50.1</mn>
+    <mi>°</mi>
+    <mtext>
+    </mtext>
+  </mrow>
+</math></p>
+<p><b>Adding Vectors Visually</b></p>
+<p>You can visualize adding two vectors as lining them up, from the first one's tip (the arrowhead), to the other's tail (the backside of the vector), then drawing a vector from the starting point to the ending point.</p>
+<p>This is called the Tip to Tail Method and you can see how Vectors <math xmlns="http://www.w3.org/1998/Math/MathML"><mover accent='true'><mi>A</mi><mo>&#x2192;</mo></mover></math>and <math xmlns="http://www.w3.org/1998/Math/MathML"><mover accent='true'><mi>B</mi><mo>&#x2192;</mo></mover></math>are added to make Vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mover accent='true'><mi>C</mi><mo>&#x2192;</mo></mover></math> in the diagram below.</p>
+
+      <p><img src="data:image/png;base64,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" alt="Description of the photo">
+      </p>
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 4 - Using Unit Vectors</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 5 - The Dot Product</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 6 - The Cross product</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown"> 
+    <div class="dropdown-header">Unit 1: Lesson 7 - Distance vs. Displacement</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 8 - Velocity vs. Speed</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 9 - Acceleration</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 10 - Relating Displacement, Velocity and Acceleration</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 11 - Horizontal Projectile Motion</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 12 - Symetric Projectile Motion</div>
+    <div class="dropdown-content">
+     
+        <!--
+  PROJECTILE MOTION WIDGET
+  ========================
+  Drop-in component. Paste anywhere between <body> tags.
+  Requires: nothing (Chart.js loaded from CDN automatically)
+  Tested in: Chrome, Firefox, Safari, Edge
+-->
+
+<div id="proj-widget" style="
+  font-family: 'Courier New', Courier, monospace;
+  background: #0d0d0d;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 700px;
+  width: 100%;
+  box-sizing: border-box;
+  color: #e0e0e0;
+">
+
+  <!-- Header -->
+  <div style="display:flex; align-items:baseline; gap:10px; margin-bottom:18px; border-bottom:1px solid #1e1e1e; padding-bottom:14px;">
+    <span style="font-size:11px; letter-spacing:0.15em; color:#555; text-transform:uppercase;">Simulator</span>
+    <span style="font-size:15px; font-weight:700; color:#fff; letter-spacing:0.05em;">Projectile Motion</span>
+  </div>
+
+  <!-- Controls grid -->
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:16px;">
+
+    <div>
+      <div style="font-size:11px; color:#555; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:6px;">
+        Velocity <span style="color:#888;">(m/s)</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <input type="range" id="pw-velocity" min="1" max="100" value="50" step="1"
+          oninput="pwUpdate()"
+          style="flex:1; accent-color:#4af; cursor:pointer;">
+        <span id="pw-velocity-out" style="font-size:13px; color:#4af; min-width:32px; text-align:right;">50</span>
+      </div>
+    </div>
+
+    <div>
+      <div style="font-size:11px; color:#555; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:6px;">
+        Angle <span style="color:#888;">(°)</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <input type="range" id="pw-angle" min="1" max="89" value="45" step="1"
+          oninput="pwUpdate()"
+          style="flex:1; accent-color:#4af; cursor:pointer;">
+        <span id="pw-angle-out" style="font-size:13px; color:#4af; min-width:32px; text-align:right;">45°</span>
+      </div>
+    </div>
+
+    <div>
+      <div style="font-size:11px; color:#555; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:6px;">
+        Init. height <span style="color:#888;">(m)</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <input type="range" id="pw-height" min="0" max="100" value="0" step="1"
+          oninput="pwUpdate()"
+          style="flex:1; accent-color:#4af; cursor:pointer;">
+        <span id="pw-height-out" style="font-size:13px; color:#4af; min-width:32px; text-align:right;">0</span>
+      </div>
+    </div>
+
+    <div>
+      <div style="font-size:11px; color:#555; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:6px;">
+        Gravity <span style="color:#888;">(m/s²)</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <input type="range" id="pw-gravity" min="1" max="25" value="9.8" step="0.1"
+          oninput="pwUpdate()"
+          style="flex:1; accent-color:#4af; cursor:pointer;">
+        <span id="pw-gravity-out" style="font-size:13px; color:#4af; min-width:32px; text-align:right;">9.8</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Stat pills -->
+  <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:16px;">
+    <div style="background:#141414; border:1px solid #1e1e1e; border-radius:8px; padding:10px 12px;">
+      <div style="font-size:10px; color:#444; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:4px;">Max height</div>
+      <div id="pw-stat-h" style="font-size:15px; font-weight:700; color:#fff;">—</div>
+    </div>
+    <div style="background:#141414; border:1px solid #1e1e1e; border-radius:8px; padding:10px 12px;">
+      <div style="font-size:10px; color:#444; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:4px;">Range</div>
+      <div id="pw-stat-r" style="font-size:15px; font-weight:700; color:#fff;">—</div>
+    </div>
+    <div style="background:#141414; border:1px solid #1e1e1e; border-radius:8px; padding:10px 12px;">
+      <div style="font-size:10px; color:#444; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:4px;">Flight time</div>
+      <div id="pw-stat-t" style="font-size:15px; font-weight:700; color:#fff;">—</div>
+    </div>
+    <div style="background:#141414; border:1px solid #1e1e1e; border-radius:8px; padding:10px 12px;">
+      <div style="font-size:10px; color:#444; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:4px;">Impact vel.</div>
+      <div id="pw-stat-i" style="font-size:15px; font-weight:700; color:#fff;">—</div>
+    </div>
+  </div>
+
+  <!-- Chart -->
+  <div style="position:relative; width:100%; height:260px;">
+    <canvas id="pw-canvas"></canvas>
+  </div>
+
+  <!-- Legend -->
+  <div style="display:flex; gap:16px; margin-top:10px; font-size:11px; color:#444; flex-wrap:wrap;">
+    <span style="display:flex; align-items:center; gap:5px;">
+      <span style="width:18px; height:2px; background:#4af; display:inline-block;"></span>Trajectory
+    </span>
+    <span style="display:flex; align-items:center; gap:5px;">
+      <span style="width:8px; height:8px; border-radius:50%; background:#f55; display:inline-block;"></span>Peak
+    </span>
+    <span style="display:flex; align-items:center; gap:5px;">
+      <span style="width:8px; height:8px; border-radius:50%; background:#4d4; display:inline-block;"></span>Landing
+    </span>
+  </div>
+
+</div>
+
+<!-- Chart.js (loaded once, safe if already on page) -->
+<script>
+(function() {
+  function initPW() {
+    var chart = null;
+
+    function calc() {
+      var v0 = +document.getElementById('pw-velocity').value;
+      var deg = +document.getElementById('pw-angle').value;
+      var h0 = +document.getElementById('pw-height').value;
+      var g  = +document.getElementById('pw-gravity').value;
+      var rad = deg * Math.PI / 180;
+      var vx = v0 * Math.cos(rad);
+      var vy = v0 * Math.sin(rad);
+      var disc = vy * vy + 2 * g * h0;
+      var T = (vy + Math.sqrt(disc)) / g;
+      var pts = [];
+      for (var i = 0; i <= 200; i++) {
+        var t = (i / 200) * T;
+        pts.push({ x: +(vx * t).toFixed(2), y: +Math.max(0, h0 + vy*t - 0.5*g*t*t).toFixed(2) });
+      }
+      var peakT = vy / g;
+      var peakX = vx * peakT;
+      var peakY = h0 + vy*peakT - 0.5*g*peakT*peakT;
+      var impactV = Math.sqrt(vx*vx + Math.pow(vy - g*T, 2));
+      return { pts, T, maxH: h0 + vy*vy/(2*g), range: vx*T, impactV, peakX, peakY };
+    }
+
+    window.pwUpdate = function() {
+      document.getElementById('pw-velocity-out').textContent = document.getElementById('pw-velocity').value;
+      document.getElementById('pw-angle-out').textContent   = document.getElementById('pw-angle').value + '°';
+      document.getElementById('pw-height-out').textContent  = document.getElementById('pw-height').value;
+      document.getElementById('pw-gravity-out').textContent = parseFloat(document.getElementById('pw-gravity').value).toFixed(1);
+
+      var r = calc();
+      document.getElementById('pw-stat-h').textContent = r.maxH.toFixed(1) + ' m';
+      document.getElementById('pw-stat-r').textContent = r.range.toFixed(1) + ' m';
+      document.getElementById('pw-stat-t').textContent = r.T.toFixed(2) + ' s';
+      document.getElementById('pw-stat-i').textContent = r.impactV.toFixed(1) + ' m/s';
+
+      if (chart) {
+        chart.data.datasets[0].data = r.pts;
+        chart.data.datasets[1].data = [{ x: +r.peakX.toFixed(2), y: +r.peakY.toFixed(2) }];
+        chart.data.datasets[2].data = [r.pts[r.pts.length - 1]];
+        chart.update('none');
+      }
+    };
+
+    var r = calc();
+    var ctx = document.getElementById('pw-canvas').getContext('2d');
+    chart = new Chart(ctx, {
+      type: 'scatter',
+      data: {
+        datasets: [
+          {
+            label: 'Trajectory',
+            data: r.pts,
+            showLine: true,
+            borderColor: '#44aaff',
+            backgroundColor: 'transparent',
+            borderWidth: 2,
+            pointRadius: 0,
+            tension: 0.4
+          },
+          {
+            label: 'Peak',
+            data: [{ x: +r.peakX.toFixed(2), y: +r.peakY.toFixed(2) }],
+            backgroundColor: '#ff5555',
+            pointRadius: 6, pointHoverRadius: 8,
+            showLine: false
+          },
+          {
+            label: 'Landing',
+            data: [r.pts[r.pts.length - 1]],
+            backgroundColor: '#44dd44',
+            pointRadius: 6, pointHoverRadius: 8,
+            showLine: false
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        animation: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            backgroundColor: '#1a1a1a',
+            borderColor: '#333',
+            borderWidth: 1,
+            titleColor: '#888',
+            bodyColor: '#ccc',
+            callbacks: {
+              label: function(c) {
+                return 'x: ' + c.parsed.x.toFixed(1) + ' m   y: ' + c.parsed.y.toFixed(1) + ' m';
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            type: 'linear', min: 0,
+            title: { display: true, text: 'Horizontal distance (m)', color: '#555', font: { size: 11, family: 'Courier New' } },
+            grid: { color: 'rgba(255,255,255,0.04)' },
+            ticks: { color: '#555', font: { size: 10, family: 'Courier New' } }
+          },
+          y: {
+            type: 'linear', min: 0,
+            title: { display: true, text: 'Height (m)', color: '#555', font: { size: 11, family: 'Courier New' } },
+            grid: { color: 'rgba(255,255,255,0.04)' },
+            ticks: { color: '#555', font: { size: 10, family: 'Courier New' } }
+          }
+        }
+      }
+    });
+
+    pwUpdate();
+  }
+
+  if (window.Chart) {
+    initPW();
+  } else {
+    var s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js';
+    s.onload = initPW;
+    document.head.appendChild(s);
+  }
+})();
+</script>
+        
+
+      
+
+    </div>
+  </div>
+  <div class="dropdown">
+    <div class="dropdown-header">Unit 1: Lesson 13 -Asymetric Projectile Motion</div>
+    <div class="dropdown-content">
+     
+        
+        
+
+      
 
     </div>
   </div>
